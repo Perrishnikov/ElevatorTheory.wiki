@@ -8,9 +8,9 @@ Each elevator has a 'inside panel' that contains each floor that it can travel t
 * Something
 
 ## Elevator Called
-Each elevator has a queue of floors that it will travel to.
-Each elevator is aware of it's present floor location.
-Each elevator has a state: **idle** or **in transit**.
-Each elevator is aware of it's 'in transit' direction: **up** or **down**.
+* Each elevator has a queue of floors that it will travel to.
+* Each elevator is aware of it's present floor location.
+* Each elevator has a state: **idle** or **in transit**.
+* Each elevator is aware of it's 'in transit' direction: **up** or **down**.
 
 * 
