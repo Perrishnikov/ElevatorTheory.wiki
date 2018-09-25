@@ -17,6 +17,7 @@ Each elevator has a 'inside panel' that contains a list of buttons for each floo
 It will determine the direction of the floor called for the first (oldest) floor in queue based on its idle location
 * Its state will become in transit.
 * Update its 'registered floor' to the present floor
+* It will move to its destination.
 
 
 ### In Transit
