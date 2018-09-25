@@ -1,7 +1,8 @@
 ## Outside Panel
 Each floor has an 'outside panel' with an up and down button.
 * Pressing the up button calls the elevator and indicates that the rider is heading up.
-* Pressing the down button calls the elevator and indicates that the rider is heading down. 
+* Pressing the down button calls the elevator and indicates that the rider is heading down.
+* Destination floor and direction-to-travel are placed in the 'floor queue
 
 ## Inside Panel
 Each elevator has a 'inside panel' that contains a list of buttons for each floor that it can travel to.
