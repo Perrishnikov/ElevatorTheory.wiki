@@ -19,7 +19,7 @@ Each elevator has a 'inside panel' that contains each floor that it can travel t
 ### In Transit
 It will stop at a floor en route to it's destination if:
 * The floor is between its last 'registered floor' (floor that it has 'binged') and the destination.
-* The 'called floor direction' is the same as it's present direction.
+* *And* The 'called floor direction' is the same as it's present direction.
 
 It will add the called floor to it's queue if:
 
