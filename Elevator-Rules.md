@@ -4,7 +4,7 @@ Each floor has an 'outside panel' with an up and down button.
 * Pressing the down button calls the elevator and indicates that the rider is heading down. 
 
 ## Inside Panel
-Each elevator has a 'inside panel' that contains each floor that it can travel to.
+Each elevator has a 'inside panel' that contains a list of buttons for each floor that it can travel to.
 * Something
 
 ## Elevator Called
@@ -14,6 +14,9 @@ Each elevator has a 'inside panel' that contains each floor that it can travel t
 * Each elevator is aware of it's 'in transit' direction: **up** or **down**.
 
 ### Idle 
+It will determine the direction of the floor called for the first (oldest) floor in queue based on its idle location
+* Its state will become in transit.
+* Update its 'registered floor' to the present floor
 
 
 ### In Transit
